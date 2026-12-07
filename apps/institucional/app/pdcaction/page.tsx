@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Acao, Envelope, Grade, Heroi, ListaTecnica, Nota, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
+import { Acao, DuasColunas, Envelope, Grade, Heroi, ListaTecnica, Nota, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
 import { marca, produto } from "@geio/tokens";
 import { metadadosDaRota } from "@/conteudo/metadados";
 
@@ -28,6 +28,52 @@ export default function PDCAction() {
           </Pilha>
         </Envelope>
       </Heroi>
+
+      <Secao rotuladaPor="titulo-origem">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Origem"
+            titulo="Por que o PDCAction existe"
+            tituloId="titulo-origem"
+            subtitulo="Daiane Gondim, técnica em Planejamento e Controle da Produção, mapeou as dores que travam o PCP hoje e a exigência que vem a seguir. O PDCAction foi criado para responder às duas."
+          />
+          <p className="rotulo">As dores do PCP hoje</p>
+          <ListaTecnica
+            itens={[
+              { codigo: "01", descricao: <><strong>Cadeia de suprimento instável</strong> — volatilidade de fornecimento e incerteza tarifária.</> },
+              { codigo: "02", descricao: <><strong>Mão de obra qualificada escassa</strong> — e custo operacional alto.</> },
+              { codigo: "03", descricao: <><strong>Fluxo de materiais ineficiente</strong> — sistemas que não se integram e manutenção que só reage à falha.</> },
+              { codigo: "04", descricao: <><strong>Previsão de demanda falha</strong> — e estoque fora de controle.</> },
+              { codigo: "05", descricao: <><strong>Ameaças cibernéticas</strong> — e dívida técnica acumulada em sistemas legados.</> },
+            ]}
+          />
+          <DuasColunas>
+            <div>
+              <p className="rotulo">O que a indústria passa a exigir — PCP 5.0</p>
+              <ul>
+                <li>Previsão de demanda precisa e estoque otimizado</li>
+                <li>Programação autônoma da produção</li>
+                <li>Manutenção preditiva e monitoramento em tempo real por agentes de IA</li>
+                <li>Oferta e demanda integradas, com digital twins para simular antes de executar</li>
+              </ul>
+            </div>
+            <div>
+              <p className="rotulo">Para onde a indústria vai — Indústria 5.0</p>
+              <ul>
+                <li>Fábricas centradas no humano, resilientes e sustentáveis, com IA agêntica</li>
+                <li>Produção personalizada em massa, com menos parada de máquina e menos custo</li>
+                <li>IA saindo dos pilotos e entrando nas operações críticas até 2027</li>
+                <li>Decisões autônomas, resiliência a rupturas e colaboração humano-robô</li>
+              </ul>
+            </div>
+          </DuasColunas>
+          <p>
+            O PDCAction foi desenhado para essa transição: a inteligência antecipa e recomenda, o
+            humano aprova, a governança registra. A indústria entra no PCP 5.0 sem perder o controle
+            da decisão.
+          </p>
+        </Envelope>
+      </Secao>
 
       <Secao rotuladaPor="titulo-camadas">
         <Envelope>
