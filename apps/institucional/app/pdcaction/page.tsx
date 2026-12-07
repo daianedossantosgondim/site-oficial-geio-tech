@@ -44,7 +44,7 @@ export default function PDCAction() {
             </div>
             <div>
               <h3>Prescritiva</h3>
-              <p>Simula cenários e recomenda a decisão mais compatível com a operação.</p>
+              <p>Recomenda a decisão mais compatível com a operação, com justificativa e prioridade.</p>
             </div>
             <div>
               <h3>Executiva supervisionada</h3>
@@ -76,7 +76,7 @@ export default function PDCAction() {
             rotulo="Em desenvolvimento"
             titulo="Como funciona, passo a passo"
             tituloId="titulo-fluxo"
-            subtitulo="O motor já roda em protótipo. Este é o caminho de cada ordem dentro do PDCAction."
+            subtitulo="O motor já roda em protótipo. Este é o caminho de cada ordem e de cada tarefa dentro do PDCAction."
           />
           <ListaTecnica
             itens={[
@@ -84,8 +84,9 @@ export default function PDCAction() {
               { codigo: "02", descricao: <><strong>Mede a incompatibilidade</strong> — calcula IIO e CCS, classifica o risco em baixo, médio, alto ou crítico e escreve o motivo de cada classificação.</> },
               { codigo: "03", descricao: <><strong>Recomenda, em ordem de prioridade</strong> — rebalancear capacidade, antecipar material crítico, resequenciar ordens ou segurar a liberação. Cada ação vem com justificativa, efeito esperado e pilar GEIO (G, E, I ou O).</> },
               { codigo: "04", descricao: <><strong>Veta antes do erro</strong> — em risco crítico, ativa a zona de veto e barra a decisão incompatível antes que ela chegue à operação, explicando por quê.</> },
-              { codigo: "05", descricao: <><strong>Executa só com aprovação</strong> — o gestor aprova ou rejeita; só a ação aprovada segue para o ERP.</> },
-              { codigo: "06", descricao: <><strong>Registra tudo</strong> — cada avaliação guarda a foto da operação naquele momento, e cada aprovação, rejeição e execução entra na trilha de auditoria.</> },
+              { codigo: "05", descricao: <><strong>Protege quem executa</strong> — cruza a exigência de cada tarefa com o limite de cada trabalhador e veta a alocação incompatível.</> },
+              { codigo: "06", descricao: <><strong>Executa só com aprovação</strong> — o gestor aprova ou rejeita; só a ação aprovada segue para o ERP.</> },
+              { codigo: "07", descricao: <><strong>Registra tudo</strong> — cada avaliação guarda a foto da operação naquele momento, e cada aprovação, rejeição e execução entra na trilha de auditoria.</> },
             ]}
           />
         </Envelope>
@@ -103,9 +104,9 @@ export default function PDCAction() {
             itens={[
               { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada, nem enviada ao ERP, sem aprovação registrada de um responsável.</> },
               { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada mudança em dados, documentos ou decisões fica registrada: o que mudou, quem efetuou, quando e com base em quê.</> },
-              { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
+              { codigo: "03", descricao: <><strong>Acesso por cargo</strong> — cada pessoa vê, decide e aprova conforme o seu cargo; só cargos habilitados validam e assinam artefatos sob o framework GEIO.</> },
               { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
-              { codigo: "05", descricao: <><strong>Conformidade NR-1</strong> — a Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
+              { codigo: "05", descricao: <><strong>Conformidade NR-1, cargo a cargo</strong> — o PDCAction é organizado por cargos e contempla todos os cargos da empresa, como exige a NR-1. A Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
             ]}
           />
         </Envelope>
