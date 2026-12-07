@@ -34,6 +34,10 @@ export default function Metodologia() {
               Estrutura de princípios, critérios, instrumentos e rotinas destinada a diagnosticar,
               reduzir e prevenir incompatibilidades entre processos, dados, decisões e sistemas.
             </p>
+            <p className="contato-linha">
+              Origem: o framework GEIO nasceu das dores reais do PCP, mapeadas por Daiane Gondim.{" "}
+              <Link href="/pdcaction#titulo-origem">Ver por que ele existe</Link>.
+            </p>
           </Pilha>
         </Envelope>
       </Heroi>
