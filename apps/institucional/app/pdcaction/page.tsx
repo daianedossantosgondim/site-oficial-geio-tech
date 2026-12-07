@@ -40,20 +40,20 @@ export default function PDCAction() {
           <p className="rotulo">As dores do PCP hoje</p>
           <ListaTecnica
             itens={[
-              { codigo: "01", descricao: <><strong>Cadeia de suprimento instável</strong> — volatilidade de fornecimento e tarifas que mudam no meio do ano.</> },
-              { codigo: "02", descricao: <><strong>Mão de obra qualificada escassa</strong> — e custo operacional alto.</> },
-              { codigo: "03", descricao: <><strong>Fluxo de materiais ineficiente</strong> — sistemas que não se integram e manutenção que só reage à falha.</> },
-              { codigo: "04", descricao: <><strong>Previsão de demanda falha</strong> — e estoque fora de controle.</> },
+              { codigo: "01", descricao: <><strong>Cadeia de suprimento instável</strong> — fornecimento volátil e tarifas que mudam no meio do ano. Planejar virou reagir.</> },
+              { codigo: "02", descricao: <><strong>Mão de obra qualificada escassa</strong> — a CNI aponta a falta de trabalhador qualificado entre os maiores entraves da indústria brasileira. O custo operacional sobe junto.</> },
+              { codigo: "03", descricao: <><strong>Sistemas que não conversam</strong> — ERP, chão de fábrica e manutenção desconectados. O material não flui e a manutenção só reage à falha.</> },
+              { codigo: "04", descricao: <><strong>Previsão de demanda falha</strong> — estoque em excesso num item, ruptura no outro.</> },
               { codigo: "05", descricao: <><strong>Ameaças cibernéticas</strong> — a indústria é o setor mais atacado por ransomware, e a dívida técnica dos sistemas legados é a porta de entrada.</> },
               { codigo: "06", descricao: <><strong>Riscos psicossociais sob fiscalização</strong> — desde 26 de maio de 2026, a NR-1 autua a empresa que não comprova a gestão desses riscos.</> },
             ]}
           />
           <DuasColunas>
             <div>
-              <p className="rotulo">O que a indústria passa a exigir</p>
+              <p className="rotulo">O que a indústria passa a exigir do PCP</p>
               <ul>
-                <li>Previsão de demanda precisa e estoque otimizado</li>
-                <li>Programação autônoma da produção</li>
+                <li>Previsão de demanda com IA e estoque otimizado</li>
+                <li>Programação da produção com autonomia crescente</li>
                 <li>Manutenção preditiva e monitoramento em tempo real por agentes de IA</li>
                 <li>Oferta e demanda integradas, com digital twins para simular antes de executar</li>
               </ul>
@@ -61,22 +61,25 @@ export default function PDCAction() {
             <div>
               <p className="rotulo">Para onde a indústria vai — Indústria 5.0</p>
               <ul>
-                <li>Fábricas centradas no humano, sustentáveis e resilientes — os três pilares definidos pela Comissão Europeia</li>
+                <li>Centrada no humano, sustentável e resiliente — os três pilares definidos pela Comissão Europeia</li>
                 <li>IA agêntica a serviço das pessoas, não no lugar delas</li>
                 <li>Produção personalizada em massa, com menos parada de máquina e menos custo</li>
                 <li>Colaboração humano-robô e resiliência a rupturas</li>
               </ul>
             </div>
           </DuasColunas>
+          <p className="rotulo">O ponto cego</p>
+          <ListaTecnica
+            itens={[
+              { codigo: "Brasil", descricao: <><strong>A indústria ainda não completou a 4.0</strong> — segundo a CNI, 74% das indústrias compraram máquinas novas em 2025, mas só 5% investiram em automação com tecnologias da Indústria 4.0.</> },
+              { codigo: "Mercado", descricao: <><strong>A promessa de autonomia corre na frente da realidade</strong> — o Gartner projeta agentes de IA semiautônomos orquestrando 10% das operações-chave de produção só em 2030, e prevê o cancelamento de mais de 40% dos projetos de IA agêntica até o fim de 2027, por custo, valor incerto e falta de controle de risco.</> },
+            ]}
+          />
           <p>
-            <strong>O risco que o mercado esconde:</strong> analistas do setor preveem o cancelamento
-            de boa parte dos projetos de IA agêntica até 2027, por custo alto, valor incerto e falta de
-            controle de risco. Autonomia sem arquitetura vira prejuízo.
-          </p>
-          <p>
-            O framework GEIO define a arquitetura da decisão. O PDCAction a executa: a inteligência
-            antecipa e recomenda, o humano aprova, a governança registra. A indústria ganha autonomia
-            com controle: nenhuma decisão crítica fica sem dono.
+            <strong>Autonomia sem arquitetura vira prejuízo.</strong> O framework GEIO define a
+            arquitetura da decisão. O PDCAction a executa: a inteligência antecipa e recomenda, o
+            humano aprova, a governança registra. A indústria avança para a Indústria 5.0 com
+            autonomia controlada — nenhuma decisão crítica fica sem dono.
           </p>
         </Envelope>
       </Secao>
