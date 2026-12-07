@@ -22,7 +22,7 @@ export default function Implantacao() {
             <h1>Implantação e Integração</h1>
             <p className="subtitulo">
               A Varredura entrega o diagnóstico e o plano. A Implantação executa esse plano na
-              operação real.
+              operação real, pelo consultor licenciado GEIO, com o software PDCAction.
             </p>
           </Pilha>
         </Envelope>
@@ -71,7 +71,7 @@ export default function Implantacao() {
             </div>
             <div>
               <h3>Relatório de Encerramento</h3>
-              <p>Documento assinado pela Arquiteta-Chefe, com evidência antes e depois.</p>
+              <p>Documento gerado pelo PDCAction e assinado pelo consultor licenciado, com evidência antes e depois.</p>
             </div>
           </Grade>
         </Envelope>

@@ -720,6 +720,9 @@ td.valor { font-family: var(--fonte-dados); font-variant-numeric: tabular-nums; 
 }
 
 @media (max-width: 760px) {
-  .apresentacao { grid-template-columns: 1fr; gap: 1.75rem; }
-  .retrato { max-width: 260px; }
+  .apresentacao { grid-template-columns: 1fr; gap: 1.75rem; justify-items: center; text-align: center; }
+  /* No celular o retrato ocupa a largura útil (até 360px), centralizado,
+     com moldura fina para não roubar espaço da foto. */
+  .retrato { max-width: min(360px, 100%); padding: 6px; margin-inline: auto; }
+  .retrato img { aspect-ratio: 480 / 524; object-fit: cover; object-position: center top; }
 }

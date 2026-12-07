@@ -5,7 +5,7 @@ import { metadadosDaRota } from "@/conteudo/metadados";
 export const metadata = metadadosDaRota({
   titulo: "Sobre",
   descricao:
-    "Daiane Gondim — Arquiteta-Chefe e criadora do framework GEIO. Formação, base teórica e registro institucional.",
+    "Daiane Gondim — criadora e desenvolvedora do framework GEIO e do software PDCAction. Formação, base teórica e registro institucional.",
   caminho: "/sobre",
 });
 
@@ -20,8 +20,9 @@ export default function Sobre() {
               <p className="rotulo">Custódia do framework</p>
               <h1>Daiane Gondim</h1>
               <p className="subtitulo">
-                Criadora, Arquiteta-Chefe e custodiante formal do framework GEIO — Gestão
-                Estrutural da Incompatibilidade Organizacional.
+                Criadora e desenvolvedora do framework GEIO — Gestão Estrutural da
+                Incompatibilidade Organizacional — e do software PDCAction. Responsável pela tecnologia da geio.tech;
+                Arquiteta-Chefe e custodiante formal do framework.
               </p>
             </Pilha>
           </div>
