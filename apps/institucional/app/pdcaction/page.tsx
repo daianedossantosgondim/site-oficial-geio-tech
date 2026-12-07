@@ -6,7 +6,7 @@ import { metadadosDaRota } from "@/conteudo/metadados";
 export const metadata = metadadosDaRota({
   titulo: "PDCAction",
   descricao:
-    "PDCAction: plataforma de inteligência operacional preditiva, prescritiva e executiva. Transforma dados operacionais em decisões estruturadas e ações supervisionadas. Em desenvolvimento.",
+    "PDCAction: plataforma de inteligência operacional preditiva, prescritiva e executiva, com governança e compliance. Transforma dados operacionais em decisões estruturadas e ações supervisionadas. Em desenvolvimento.",
   caminho: "/pdcaction",
 });
 
@@ -63,8 +63,27 @@ export default function PDCAction() {
               { codigo: "02", descricao: <><strong>Alertas inteligentes</strong> — sinaliza quando um indicador sobe, uma carga passa do limite ou um prazo se aproxima.</> },
               { codigo: "03", descricao: <><strong>Integração com ERP</strong> — trabalha sobre o sistema que a empresa já tem, sem substituí-lo.</> },
               { codigo: "04", descricao: <><strong>Melhoria contínua digital</strong> — o ciclo PDCA e o Kaizen rodando dentro da operação, não em reuniões.</> },
-              { codigo: "05", descricao: <><strong>Rastreabilidade</strong> — cada decisão validada fica registrada: quem aprovou, quando e com base em quê.</> },
-              { codigo: "06", descricao: <><strong>Framework GEIO aplicado</strong> — recálculo contínuo de IIO e CCS por Campo de Ordem, base da <Link href="/varredura-in-company">Varredura</Link> feita por consultores licenciados.</> },
+              { codigo: "05", descricao: <><strong>Framework GEIO aplicado</strong> — recálculo contínuo de IIO e CCS por Campo de Ordem, base da <Link href="/varredura-in-company">Varredura</Link> feita por consultores licenciados.</> },
+            ]}
+          />
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-governanca">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Governança e compliance"
+            titulo="Toda decisão tem dono, registro e regra"
+            tituloId="titulo-governanca"
+            subtitulo="A inteligência recomenda; a governança decide quem aprova, registra o porquê e impede que o erro volte."
+          />
+          <ListaTecnica
+            itens={[
+              { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada sem aprovação de um responsável.</> },
+              { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada decisão fica registrada: quem aprovou, quando e com base em quais dados.</> },
+              { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
+              { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
+              { codigo: "05", descricao: <><strong>Conformidade NR-1</strong> — a Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
             ]}
           />
         </Envelope>
