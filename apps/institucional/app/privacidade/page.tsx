@@ -57,7 +57,7 @@ const ITENS: ItemLegal[] = [
         <TabelaTecnica
           colunas={["Situação", "Dados", "Finalidade", "Base legal (LGPD)"]}
           linhas={[
-            ["Você nos escreve", "Nome, e-mail e o que você contar na mensagem", "Responder, orçar, agendar", "Art. 7º, V — procedimentos preliminares de contrato"],
+            ["Você nos escreve", "Nome, e-mail e o que você contar na mensagem", "Responder e orçar", "Art. 7º, V — procedimentos preliminares de contrato"],
             ["Você compra o Diagnóstico", "Nome, e-mail, CPF ou CNPJ e dados de pagamento", "Processar a compra e entregar os artefatos", "Art. 7º, V — execução de contrato"],
             ["Emissão fiscal e contábil", "Dados de identificação e da transação", "Cumprir obrigação legal", "Art. 7º, II — obrigação legal"],
           ]}

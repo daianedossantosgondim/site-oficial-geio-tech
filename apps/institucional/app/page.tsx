@@ -155,7 +155,7 @@ export default function Home() {
               <ul>
                 <li>Consultoria genérica</li>
                 <li>Treinamento motivacional</li>
-                <li>Implantação de software</li>
+                <li>Software de prateleira</li>
                 <li>Gestão de pessoas</li>
                 <li>Promessa de substituir o decisor</li>
               </ul>

@@ -20,11 +20,12 @@ export default function Varredura() {
       <Heroi>
         <Envelope>
           <Pilha>
-            <p className="rotulo">Etapa 2 da sequência</p>
+            <p className="rotulo">Etapa 2 da sequência · em desenvolvimento</p>
             <h1>Varredura Paramétrica In-Company</h1>
             <p className="subtitulo">
-              Aplicação do framework GEIO na empresa inteira — causas-raiz, interfaces
-              organizacionais, restrições estruturais e governança — aplicada por consultores licenciados, com o software PDCAction conduzindo o método.
+              O framework GEIO aplicado na empresa inteira: causas-raiz, interfaces entre setores,
+              restrições estruturais e governança. Quem aplica é o consultor licenciado GEIO, com o
+              software PDCAction.
             </p>
           </Pilha>
         </Envelope>
@@ -96,7 +97,7 @@ export default function Varredura() {
               rotulo="Em desenvolvimento"
               titulo="Lista de interesse"
               tituloId="titulo-solicitacao"
-              subtitulo="A Varredura será aplicada por consultores licenciados GEIO com o software PDCAction, hoje em desenvolvimento. Indústrias e consultores podem entrar na lista de interesse e ser avisados no lançamento."
+              subtitulo="O PDCAction está em desenvolvimento. Indústrias e consultores entram na lista de interesse e são avisados no lançamento."
             />
             <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Entrar na lista de interesse</Acao>
             <Nota className="espaco-acima-largo">

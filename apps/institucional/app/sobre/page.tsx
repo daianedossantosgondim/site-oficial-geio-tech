@@ -5,7 +5,7 @@ import { metadadosDaRota } from "@/conteudo/metadados";
 export const metadata = metadadosDaRota({
   titulo: "Sobre",
   descricao:
-    "Daiane Gondim — Arquiteta-Chefe da GEIO, criadora do framework GEIO e desenvolvedora do software PDCAction. Formação, base teórica e registro institucional.",
+    "Daiane Gondim — criadora do framework GEIO e do software PDCAction, Arquiteta-Chefe da geio.tech. Formação, base teórica e registro institucional.",
   caminho: "/sobre",
 });
 
@@ -17,13 +17,13 @@ export default function Sobre() {
           <div className="apresentacao">
             <Retrato base="/daiane-gondim" alt="Retrato de Daiane Gondim" prioritario />
             <Pilha>
-              <p className="rotulo">Custódia do framework</p>
+              <p className="rotulo">Criadora · Arquiteta-Chefe</p>
               <h1>Daiane Gondim</h1>
               <p className="subtitulo">
-                Arquiteta-Chefe da GEIO. Criou o framework GEIO — Gestão Estrutural da
-                Incompatibilidade Organizacional — e desenvolve o PDCAction, plataforma de inteligência operacional.
-                Conduz a tecnologia da geio.tech e responde, como custodiante formal, pela integridade
-                do método.
+                Criadora do framework GEIO — Gestão Estrutural da Incompatibilidade Organizacional — e
+                do software PDCAction. Arquiteta-Chefe da geio.tech: comanda a tecnologia, desenvolve o
+                PDCAction e define as regras do método. Nenhuma alteração no framework GEIO entra em
+                vigor sem a sua validação.
               </p>
             </Pilha>
           </div>
@@ -66,7 +66,7 @@ export default function Sobre() {
             itens={[
               { codigo: "Instituição", descricao: <><strong>geio.tech</strong> — CNPJ {marca.cnpj}, {marca.cidade}.</> },
               { codigo: "Fundação", descricao: <>Framework instituído em <strong>08 de abril de 2026</strong>, com propriedade intelectual reservada.</> },
-              { codigo: "Governança", descricao: "Composição provisória unipessoal, com custódia formal declarada." },
+              { codigo: "Governança", descricao: "Unipessoal nesta fase. Daiane Gondim detém a custódia formal do framework e valida toda alteração no método." },
             ]}
           />
         </Envelope>
@@ -102,7 +102,7 @@ export default function Sobre() {
               </div>
             </Grade>
             <Nota className="espaco-acima-largo">
-              Contato institucional — agendamento e dúvidas:{" "}
+              Contato institucional, canal único:{" "}
               <a href={`mailto:${marca.email}`}>{marca.email}</a>
             </Nota>
           </Pilha>

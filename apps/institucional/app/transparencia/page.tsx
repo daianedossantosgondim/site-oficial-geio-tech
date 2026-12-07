@@ -67,7 +67,7 @@ export default function Transparencia() {
           <TabelaTecnica
             colunas={["Quando", "Dados", "Finalidade", "Base legal", "Retenção"]}
             linhas={[
-              ["Você escreve por e-mail", "Nome, e-mail, conteúdo da mensagem", "Responder, orçar, agendar", "Art. 7º, V", "2 anos do último contato"],
+              ["Você escreve por e-mail", "Nome, e-mail, conteúdo da mensagem", "Responder e orçar", "Art. 7º, V", "2 anos do último contato"],
               ["Você compra o Diagnóstico", "Nome, e-mail, CPF ou CNPJ", "Executar o contrato e entregar", "Art. 7º, V", "5 anos (CDC)"],
               ["Emissão fiscal", "Identificação e transação", "Obrigação legal", "Art. 7º, II", "Prazo tributário"],
               ["Você usa a calculadora", "Nenhum", "—", "Não se aplica", "Nada é retido"],

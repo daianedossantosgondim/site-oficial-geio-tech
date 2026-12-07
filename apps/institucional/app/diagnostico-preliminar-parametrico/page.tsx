@@ -154,7 +154,7 @@ export default function PaginaProduto() {
               { codigo: "Passo 1", descricao: <>Pagamento único de {produto.precoTexto} pela plataforma Kiwify, que intermedeia a transação. A GEIO não coleta nem armazena dados de cartão.</> },
               { codigo: "Passo 2", descricao: "Acesso aos três artefatos liberado imediatamente pela própria plataforma. Sem fila, sem agendamento, sem reunião de apresentação." },
               { codigo: "Passo 3", descricao: <>Dúvidas sobre o conteúdo entregue vão direto para a Arquiteta-Chefe, por e-mail: <a href={`mailto:${marca.email}`}>{marca.email}</a>. Canal único, com registro formal da solicitação.</> },
-              { codigo: "Passo 4", descricao: <>A etapa seguinte é a <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link>, aplicada por consultor licenciado GEIO com o PDCAction — se e quando fizer sentido.</> },
+              { codigo: "Passo 4", descricao: <>A etapa seguinte é a <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link>, aplicada por consultor licenciado GEIO com o PDCAction, em desenvolvimento. Seguir é decisão sua.</> },
             ]}
           />
           <Nota className="espaco-acima-largo">
@@ -183,8 +183,8 @@ export default function PaginaProduto() {
               itens: [
                 "Você procura treinamento motivacional ou gestão de pessoas",
                 "Você espera que alguém decida no seu lugar",
-                "Você quer implantação de software",
-                "Você precisa de execução do redesenho agora — isso é a etapa 3, não esta",
+                "Você quer um software pronto agora — o PDCAction está em desenvolvimento",
+                "Você precisa executar o redesenho agora — isso é a etapa 3, não esta",
               ],
             }}
           />
@@ -195,7 +195,7 @@ export default function PaginaProduto() {
         <Envelope className="pilha-larga">
           <SecaoCabecalho
             rotulo="A sequência"
-            titulo="Esta é a etapa 1 de 3"
+            titulo="Esta é a etapa 1 de 4"
             tituloId="titulo-sequencia"
             subtitulo="Cada etapa entrega o insumo da seguinte. Nenhuma é pulada: o diagnóstico precede o plano, o plano precede a execução."
           />
