@@ -12,7 +12,7 @@ export const metadata = metadadosDaRota({
   caminho: "/varredura-in-company",
 });
 
-const ASSUNTO = encodeURIComponent("Varredura Paramétrica In-Company - framework GEIO com PDCAction");
+const ASSUNTO = encodeURIComponent("Lista de interesse - Varredura GEIO com PDCAction");
 
 export default function Varredura() {
   return (
@@ -93,16 +93,15 @@ export default function Varredura() {
         <Envelope>
           <Pilha>
             <SecaoCabecalho
-              rotulo="Solicitação"
-              titulo="Agendamento por e-mail"
+              rotulo="Em desenvolvimento"
+              titulo="Lista de interesse"
               tituloId="titulo-solicitacao"
-              subtitulo="Indústrias: informe o número de setores e o segmento da operação. Consultores interessados em aplicar o framework GEIO com o PDCAction: informe sua área de atuação."
+              subtitulo="A Varredura será aplicada por consultores licenciados GEIO com o software PDCAction, hoje em desenvolvimento. Indústrias e consultores podem entrar na lista de interesse e ser avisados no lançamento."
             />
-            <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Solicitar por e-mail</Acao>
+            <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Entrar na lista de interesse</Acao>
             <Nota className="espaco-acima-largo">
-              Empresas que concluem a Varredura têm acesso à{" "}
-              <Link href="/implantacao-e-integracao">Implantação e Integração</Link>, que executa o
-              Plano de Compatibilização na operação real.
+              Disponível agora:{" "}
+              <Link href="/diagnostico-preliminar-parametrico">{produto.nome}</Link>.
             </Nota>
           </Pilha>
         </Envelope>
