@@ -15,7 +15,7 @@ export const PERGUNTAS_PRODUTO: Pergunta[] = [
       "Não. O produto é autoatendido: pagamento único e entrega digital imediata, sem agendamento e sem reunião prévia.",
   },
   {
-    pergunta: "Isso é assinatura?",
+    pergunta: "O Diagnóstico é assinatura?",
     resposta: `Não. É pagamento único de ${produto.precoTexto}, sem mensalidade e sem renovação automática.`,
     textoSimples: `Não. É pagamento único de ${produto.precoTexto}, sem mensalidade e sem renovação automática.`,
   },
@@ -27,10 +27,10 @@ export const PERGUNTAS_PRODUTO: Pergunta[] = [
       "Não. O ERP registra, mas não estrutura decisão. O trabalho é sobre a arquitetura de decisão em torno do sistema que já existe.",
   },
   {
-    pergunta: "Qual a diferença entre isto e a Varredura In-Company?",
+    pergunta: "Qual a diferença entre o Diagnóstico e a Varredura In-Company?",
     resposta: (
       <>
-        Este é uma leitura autoatendida, entregue digitalmente, sem visita. A{" "}
+        O Diagnóstico Preliminar Paramétrico GEIO é uma leitura autoatendida, entregue digitalmente, sem visita. A{" "}
         <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link> é a aplicação
         do framework GEIO na operação inteira, por consultor licenciado com o software PDCAction:
         entrevistas por setor, observação de fluxo e cálculo de IIO e CCS sobre dados reais da sua
