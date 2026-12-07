@@ -40,16 +40,17 @@ export default function PDCAction() {
           <p className="rotulo">As dores do PCP hoje</p>
           <ListaTecnica
             itens={[
-              { codigo: "01", descricao: <><strong>Cadeia de suprimento instável</strong> — volatilidade de fornecimento e incerteza tarifária.</> },
+              { codigo: "01", descricao: <><strong>Cadeia de suprimento instável</strong> — volatilidade de fornecimento e tarifas que mudam no meio do ano.</> },
               { codigo: "02", descricao: <><strong>Mão de obra qualificada escassa</strong> — e custo operacional alto.</> },
               { codigo: "03", descricao: <><strong>Fluxo de materiais ineficiente</strong> — sistemas que não se integram e manutenção que só reage à falha.</> },
               { codigo: "04", descricao: <><strong>Previsão de demanda falha</strong> — e estoque fora de controle.</> },
-              { codigo: "05", descricao: <><strong>Ameaças cibernéticas</strong> — e dívida técnica acumulada em sistemas legados.</> },
+              { codigo: "05", descricao: <><strong>Ameaças cibernéticas</strong> — a indústria é o setor mais atacado por ransomware, e a dívida técnica dos sistemas legados é a porta de entrada.</> },
+              { codigo: "06", descricao: <><strong>Riscos psicossociais sob fiscalização</strong> — desde 26 de maio de 2026, a NR-1 autua a empresa que não comprova a gestão desses riscos.</> },
             ]}
           />
           <DuasColunas>
             <div>
-              <p className="rotulo">O que a indústria passa a exigir — PCP 5.0</p>
+              <p className="rotulo">O que a indústria passa a exigir — o que a GEIO chama de PCP 5.0</p>
               <ul>
                 <li>Previsão de demanda precisa e estoque otimizado</li>
                 <li>Programação autônoma da produção</li>
@@ -60,17 +61,22 @@ export default function PDCAction() {
             <div>
               <p className="rotulo">Para onde a indústria vai — Indústria 5.0</p>
               <ul>
-                <li>Fábricas centradas no humano, resilientes e sustentáveis, com IA agêntica</li>
+                <li>Fábricas centradas no humano, sustentáveis e resilientes — os três pilares definidos pela Comissão Europeia</li>
+                <li>IA agêntica a serviço das pessoas, não no lugar delas</li>
                 <li>Produção personalizada em massa, com menos parada de máquina e menos custo</li>
-                <li>IA saindo dos pilotos e entrando nas operações críticas até 2027</li>
-                <li>Decisões autônomas, resiliência a rupturas e colaboração humano-robô</li>
+                <li>Colaboração humano-robô e resiliência a rupturas</li>
               </ul>
             </div>
           </DuasColunas>
           <p>
+            <strong>O risco que o mercado esconde:</strong> analistas do setor preveem o cancelamento
+            de boa parte dos projetos de IA agêntica até 2027, por custo alto, valor incerto e falta de
+            controle de risco. Autonomia sem arquitetura vira prejuízo.
+          </p>
+          <p>
             O framework GEIO define a arquitetura da decisão. O PDCAction a executa: a inteligência
-            antecipa e recomenda, o humano aprova, a governança registra. A indústria entra no PCP 5.0
-            sem perder o controle da decisão.
+            antecipa e recomenda, o humano aprova, a governança registra. A indústria ganha autonomia
+            com controle: nenhuma decisão crítica fica sem dono.
           </p>
         </Envelope>
       </Secao>
