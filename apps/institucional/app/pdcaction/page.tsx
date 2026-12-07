@@ -82,7 +82,7 @@ export default function PDCAction() {
             itens={[
               { codigo: "01", descricao: <><strong>Lê a operação</strong> — os sinais de cada ordem: atraso, cobertura de estoque, uso da capacidade, conflito de setup, falta de material crítico e bloqueio da qualidade.</> },
               { codigo: "02", descricao: <><strong>Mede a incompatibilidade</strong> — calcula IIO e CCS, classifica o risco em baixo, médio, alto ou crítico e escreve o motivo de cada classificação.</> },
-              { codigo: "03", descricao: <><strong>Recomenda, em ordem de prioridade</strong> — rebalancear capacidade, antecipar material crítico, resequenciar ordens ou segurar a liberação. Cada ação vem com justificativa, efeito esperado e pilar GEIO (G, E, I ou O).</> },
+              { codigo: "03", descricao: <><strong>Recomenda, em ordem de prioridade</strong> — rebalancear capacidade, antecipar material crítico, resequenciar ordens ou segurar a liberação. Cada ação vem com justificativa e efeito esperado.</> },
               { codigo: "04", descricao: <><strong>Veta antes do erro</strong> — em risco crítico, ativa a zona de veto e barra a decisão incompatível antes que ela chegue à operação, explicando por quê.</> },
               { codigo: "05", descricao: <><strong>Protege quem executa</strong> — cruza a exigência de cada tarefa com o limite de cada trabalhador e veta a alocação incompatível.</> },
               { codigo: "06", descricao: <><strong>Executa só com aprovação</strong> — o gestor aprova ou rejeita; só a ação aprovada segue para o ERP.</> },
