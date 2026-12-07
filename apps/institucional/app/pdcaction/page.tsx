@@ -33,9 +33,9 @@ export default function PDCAction() {
         <Envelope className="pilha-larga">
           <SecaoCabecalho
             rotulo="Origem"
-            titulo="Por que o PDCAction existe"
+            titulo="Por que o framework GEIO e o PDCAction existem"
             tituloId="titulo-origem"
-            subtitulo="Daiane Gondim, técnica em Planejamento e Controle da Produção, mapeou as dores que travam o PCP hoje e a exigência que vem a seguir. O PDCAction foi criado para responder às duas."
+            subtitulo="Daiane Gondim, técnica em Planejamento e Controle da Produção, mapeou as dores que travam o PCP hoje e a exigência que vem a seguir. O framework GEIO e o PDCAction foram criados a partir dessas demandas."
           />
           <p className="rotulo">As dores do PCP hoje</p>
           <ListaTecnica
@@ -68,9 +68,9 @@ export default function PDCAction() {
             </div>
           </DuasColunas>
           <p>
-            O PDCAction foi desenhado para essa transição: a inteligência antecipa e recomenda, o
-            humano aprova, a governança registra. A indústria entra no PCP 5.0 sem perder o controle
-            da decisão.
+            O framework GEIO define a arquitetura da decisão. O PDCAction a executa: a inteligência
+            antecipa e recomenda, o humano aprova, a governança registra. A indústria entra no PCP 5.0
+            sem perder o controle da decisão.
           </p>
         </Envelope>
       </Secao>
