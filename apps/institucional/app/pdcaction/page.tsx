@@ -70,6 +70,27 @@ export default function PDCAction() {
         </Envelope>
       </Secao>
 
+      <Secao rotuladaPor="titulo-fluxo">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Em desenvolvimento"
+            titulo="Como funciona, passo a passo"
+            tituloId="titulo-fluxo"
+            subtitulo="O motor já roda em protótipo. Este é o caminho de cada ordem dentro do PDCAction."
+          />
+          <ListaTecnica
+            itens={[
+              { codigo: "01", descricao: <><strong>Lê a operação</strong> — os sinais de cada ordem: atraso, cobertura de estoque, uso da capacidade, conflito de setup, falta de material crítico e bloqueio da qualidade.</> },
+              { codigo: "02", descricao: <><strong>Mede a incompatibilidade</strong> — calcula IIO e CCS, classifica o risco em baixo, médio, alto ou crítico e escreve o motivo de cada classificação.</> },
+              { codigo: "03", descricao: <><strong>Recomenda, em ordem de prioridade</strong> — rebalancear capacidade, antecipar material crítico, resequenciar ordens ou segurar a liberação. Cada ação vem com justificativa, efeito esperado e pilar GEIO (G, E, I ou O).</> },
+              { codigo: "04", descricao: <><strong>Veta antes do erro</strong> — em risco crítico, ativa a zona de veto e barra a decisão incompatível antes que ela chegue à operação, explicando por quê.</> },
+              { codigo: "05", descricao: <><strong>Executa só com aprovação</strong> — o gestor aprova ou rejeita; só a ação aprovada segue para o ERP.</> },
+              { codigo: "06", descricao: <><strong>Registra tudo</strong> — cada avaliação guarda a foto da operação naquele momento, e cada aprovação, rejeição e execução entra na trilha de auditoria.</> },
+            ]}
+          />
+        </Envelope>
+      </Secao>
+
       <Secao rotuladaPor="titulo-governanca">
         <Envelope className="pilha-larga">
           <SecaoCabecalho
@@ -80,7 +101,7 @@ export default function PDCAction() {
           />
           <ListaTecnica
             itens={[
-              { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada sem aprovação de um responsável.</> },
+              { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada, nem enviada ao ERP, sem aprovação registrada de um responsável.</> },
               { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada mudança em dados, documentos ou decisões fica registrada: o que mudou, quem efetuou, quando e com base em quê.</> },
               { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
               { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
@@ -127,7 +148,7 @@ export default function PDCAction() {
             rotulo="Visão"
             titulo="O futuro digital twin da gestão"
             tituloId="titulo-visao"
-            subtitulo="O PDCAction caminha para ser o gêmeo digital da gestão: uma réplica viva da operação, com seus processos, decisões e indicadores, onde cada decisão pode ser testada antes de chegar à operação real."
+            subtitulo="O PDCAction caminha para ser o gêmeo digital da gestão: uma réplica viva da operação, com seus processos, decisões e indicadores, onde cada decisão pode ser testada antes de chegar à operação real. A base já existe: cada avaliação guarda a foto da operação naquele momento, e esse histórico é o começo do gêmeo digital."
           />
         </Envelope>
       </Secao>
