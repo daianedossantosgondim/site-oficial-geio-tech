@@ -1,0 +1,153 @@
+import Link from "next/link";
+import { Acao, Envelope, Grade, Heroi, ListaTecnica, Nota, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
+import { marca, produto } from "@geio/tokens";
+import { metadadosDaRota } from "@/conteudo/metadados";
+
+export const metadata = metadadosDaRota({
+  titulo: "PDCAction",
+  descricao:
+    "PDCAction: plataforma de inteligência operacional preditiva, prescritiva e executiva, com governança e compliance. Transforma dados operacionais em decisões estruturadas e ações supervisionadas. Em desenvolvimento.",
+  caminho: "/pdcaction",
+});
+
+const ASSUNTO = encodeURIComponent("Lista de interesse - PDCAction");
+
+export default function PDCAction() {
+  return (
+    <>
+      <Heroi>
+        <Envelope>
+          <Pilha>
+            <p className="rotulo">Software · em desenvolvimento</p>
+            <h1>PDCAction</h1>
+            <p className="subtitulo">
+              Plataforma de inteligência operacional preditiva, prescritiva e executiva. Transforma
+              dados operacionais em decisões estruturadas e ações supervisionadas — com mais
+              eficiência, previsibilidade e melhoria contínua.
+            </p>
+          </Pilha>
+        </Envelope>
+      </Heroi>
+
+      <Secao rotuladaPor="titulo-camadas">
+        <Envelope>
+          <SecaoCabecalho
+            rotulo="Como pensa"
+            titulo="Três camadas de inteligência"
+            tituloId="titulo-camadas"
+            subtitulo="Cada camada entrega o insumo da seguinte. Nenhuma decisão crítica é executada sem validação humana."
+          />
+          <Grade>
+            <div>
+              <h3>Preditiva</h3>
+              <p>Antecipa riscos operacionais antes que virem desvio, retrabalho ou parada.</p>
+            </div>
+            <div>
+              <h3>Prescritiva</h3>
+              <p>Simula cenários e recomenda a decisão mais compatível com a operação.</p>
+            </div>
+            <div>
+              <h3>Executiva supervisionada</h3>
+              <p>Executa as decisões aprovadas, integrada aos sistemas que a empresa já usa.</p>
+            </div>
+          </Grade>
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-funcoes">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho rotulo="O que faz" titulo="Muito além de aplicar um método" tituloId="titulo-funcoes" />
+          <ListaTecnica
+            itens={[
+              { codigo: "01", descricao: <><strong>Decisão estruturada por dados</strong> — organiza a decisão operacional que hoje vive em planilhas e mediação manual.</> },
+              { codigo: "02", descricao: <><strong>Alertas inteligentes</strong> — sinaliza quando um indicador sobe, uma carga passa do limite ou um prazo se aproxima.</> },
+              { codigo: "03", descricao: <><strong>Integração com ERP</strong> — trabalha sobre o sistema que a empresa já tem, sem substituí-lo.</> },
+              { codigo: "04", descricao: <><strong>Melhoria contínua digital</strong> — o ciclo PDCA e o Kaizen rodando dentro da operação, não em reuniões.</> },
+              { codigo: "05", descricao: <><strong>Framework GEIO aplicado</strong> — recálculo contínuo de IIO e CCS por Campo de Ordem, base da <Link href="/varredura-in-company">Varredura</Link> feita por consultores licenciados.</> },
+            ]}
+          />
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-governanca">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Governança e compliance"
+            titulo="Toda decisão tem dono, registro e regra"
+            tituloId="titulo-governanca"
+            subtitulo="A inteligência recomenda; a governança decide quem aprova, registra o porquê e impede que o erro volte."
+          />
+          <ListaTecnica
+            itens={[
+              { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada sem aprovação de um responsável.</> },
+              { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada decisão fica registrada: quem aprovou, quando e com base em quais dados.</> },
+              { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
+              { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
+              { codigo: "05", descricao: <><strong>Conformidade NR-1</strong> — a Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
+            ]}
+          />
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-para-quem">
+        <Envelope>
+          <SecaoCabecalho rotulo="Para quem" titulo="Operações que já têm dados, mas ainda decidem no improviso" tituloId="titulo-para-quem" />
+          <Grade>
+            <div>
+              <h3>Indústrias</h3>
+              <p>Pequeno, médio e grande porte, com operação produtiva ou logística complexa, que usam ERP mas ainda dependem de planilhas para decidir.</p>
+            </div>
+            <div>
+              <h3>Gestores de operação</h3>
+              <p>PCP, operações, supply chain e diretoria industrial responsáveis por eficiência e previsibilidade.</p>
+            </div>
+            <div>
+              <h3>Consultores</h3>
+              <p>Profissionais que atendem a indústria e aplicam o framework GEIO com o PDCAction.</p>
+            </div>
+          </Grade>
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-modelo">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Modelo"
+            titulo="Business as a System, em nuvem"
+            tituloId="titulo-modelo"
+            subtitulo="Assinatura da plataforma em ambiente cloud, com implantação assistida, integração com ERP, suporte técnico e treinamento das equipes."
+          />
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-visao">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Visão"
+            titulo="O futuro digital twin da gestão"
+            tituloId="titulo-visao"
+            subtitulo="O PDCAction caminha para ser o gêmeo digital da gestão: uma réplica viva da operação, com seus processos, decisões e indicadores, onde cada decisão pode ser testada antes de chegar à operação real."
+          />
+        </Envelope>
+      </Secao>
+
+      <Secao rotuladaPor="titulo-interesse">
+        <Envelope>
+          <Pilha>
+            <SecaoCabecalho
+              rotulo="Em desenvolvimento"
+              titulo="Lista de interesse"
+              tituloId="titulo-interesse"
+              subtitulo="O PDCAction está em desenvolvimento. Indústrias, consultores e parceiros podem entrar na lista de interesse e ser avisados no lançamento."
+            />
+            <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Entrar na lista de interesse</Acao>
+            <Nota className="espaco-acima-largo">
+              Disponível agora:{" "}
+              <Link href="/diagnostico-preliminar-parametrico">{produto.nome}</Link>.
+            </Nota>
+          </Pilha>
+        </Envelope>
+      </Secao>
+    </>
+  );
+}

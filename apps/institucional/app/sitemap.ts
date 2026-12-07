@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/diagnostico-preliminar-parametrico", 0.9],
     ["/varredura-in-company", 0.8],
     ["/implantacao-e-integracao", 0.7],
+    ["/pdcaction", 0.8],
     ["/metodologia", 0.7],
     ["/sobre", 0.5],
     ["/faq", 0.5],
