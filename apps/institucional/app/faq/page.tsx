@@ -1,5 +1,5 @@
 import { Envelope, FAQ, faqParaJsonLd, Heroi, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
-import { marca } from "@geio/tokens";
+import { marca, produto } from "@geio/tokens";
 import { PERGUNTAS_FRAMEWORK, PERGUNTAS_PRODUTO } from "@/conteudo/perguntas";
 import { metadadosDaRota } from "@/conteudo/metadados";
 
@@ -31,14 +31,14 @@ export default function PaginaFAQ() {
 
       <Secao rotuladaPor="titulo-framework">
         <Envelope>
-          <SecaoCabecalho rotulo="Framework" titulo="Sobre o método" tituloId="titulo-framework" />
+          <SecaoCabecalho rotulo="Framework" titulo="Framework GEIO: o método" tituloId="titulo-framework" />
           <FAQ perguntas={PERGUNTAS_FRAMEWORK} />
         </Envelope>
       </Secao>
 
       <Secao rotuladaPor="titulo-produto">
         <Envelope>
-          <SecaoCabecalho rotulo="Produto" titulo="Sobre a compra e a entrega" tituloId="titulo-produto" />
+          <SecaoCabecalho rotulo="Produto à venda" titulo={`${produto.nome}: compra e entrega`} tituloId="titulo-produto" />
           <FAQ perguntas={PERGUNTAS_PRODUTO} />
         </Envelope>
       </Secao>
