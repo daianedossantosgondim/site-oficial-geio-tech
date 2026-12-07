@@ -61,9 +61,10 @@ export default function PDCAction() {
             itens={[
               { codigo: "01", descricao: <><strong>Decisão estruturada por dados</strong> — organiza a decisão operacional que hoje vive em planilhas e mediação manual.</> },
               { codigo: "02", descricao: <><strong>Alertas inteligentes</strong> — sinaliza quando um indicador sobe, uma carga passa do limite ou um prazo se aproxima.</> },
-              { codigo: "03", descricao: <><strong>Integração com ERP</strong> — trabalha sobre o sistema que a empresa já tem, sem substituí-lo.</> },
-              { codigo: "04", descricao: <><strong>Melhoria contínua digital</strong> — o ciclo PDCA e o Kaizen rodando dentro da operação, não em reuniões.</> },
-              { codigo: "05", descricao: <><strong>Framework GEIO aplicado</strong> — recálculo contínuo de IIO e CCS por Campo de Ordem, base da <Link href="/varredura-in-company">Varredura</Link> feita por consultores licenciados.</> },
+              { codigo: "03", descricao: <><strong>Todos os dados do ERP em um só lugar</strong> — puxa os dados do ERP que a empresa já tem e os organiza para a decisão, sem substituir o sistema.</> },
+              { codigo: "04", descricao: <><strong>Organização automática de documentos</strong> — classifica, renomeia e arquiva pastas e documentos da empresa num padrão único, com cada arquivo rastreável.</> },
+              { codigo: "05", descricao: <><strong>Melhoria contínua digital</strong> — o ciclo PDCA e o Kaizen rodando dentro da operação, não em reuniões.</> },
+              { codigo: "06", descricao: <><strong>Framework GEIO aplicado</strong> — recálculo contínuo de IIO e CCS por Campo de Ordem, base da <Link href="/varredura-in-company">Varredura</Link> feita por consultores licenciados.</> },
             ]}
           />
         </Envelope>
@@ -80,7 +81,7 @@ export default function PDCAction() {
           <ListaTecnica
             itens={[
               { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada sem aprovação de um responsável.</> },
-              { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada decisão fica registrada: quem aprovou, quando e com base em quais dados.</> },
+              { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada mudança em dados, documentos ou decisões fica registrada: o que mudou, quem efetuou, quando e com base em quê.</> },
               { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
               { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
               { codigo: "05", descricao: <><strong>Conformidade NR-1</strong> — a Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
