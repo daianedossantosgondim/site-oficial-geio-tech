@@ -67,9 +67,9 @@ export const PERGUNTAS_PRODUTO: Pergunta[] = [
   {
     pergunta: "Serve para qual porte de empresa?",
     resposta:
-      "Indústrias de pequeno e médio porte com operação produtiva ou logística complexa, que já utilizam ERP mas ainda dependem de planilhas e mediação manual para decidir.",
+      "Indústrias de pequeno, médio e grande porte com operação produtiva ou logística complexa, que já utilizam ERP mas ainda dependem de planilhas e mediação manual para decidir.",
     textoSimples:
-      "Indústrias de pequeno e médio porte com operação produtiva ou logística complexa, que já utilizam ERP mas ainda dependem de planilhas para decidir.",
+      "Indústrias de pequeno, médio e grande porte com operação produtiva ou logística complexa, que já utilizam ERP mas ainda dependem de planilhas para decidir.",
   },
 ];
 
@@ -99,26 +99,26 @@ export const PERGUNTAS_FRAMEWORK: Pergunta[] = [
     pergunta: "Há suporte após a entrega?",
     resposta: (
       <>
-        Sim. Dúvidas institucionais por e-mail:{" "}
-        <a href="mailto:daianegondim@unipam.edu.br">daianegondim@unipam.edu.br</a>. Operações que
-        concluem a Varredura podem seguir, com o consultor licenciado, para a{" "}
-        <Link href="/implantacao-e-integracao">Implantação e Integração</Link>, que executa o Plano
-        de Compatibilização e mede o resultado.
+        Sim. Dúvidas sobre o conteúdo entregue vão por e-mail:{" "}
+        <a href="mailto:daianegondim@unipam.edu.br">daianegondim@unipam.edu.br</a>. Depois da
+        Varredura vem a <Link href="/implantacao-e-integracao">Implantação e Integração</Link>, que
+        executa o Plano de Compatibilização e mede o resultado. As duas são aplicadas por consultor
+        licenciado com o PDCAction, em desenvolvimento.
       </>
     ),
     textoSimples:
-      "Sim. Dúvidas institucionais por e-mail. Operações que concluem a Varredura podem seguir para a Implantação e Integração com o consultor licenciado.",
+      "Sim. Dúvidas sobre o conteúdo entregue vão por e-mail. Depois da Varredura vem a Implantação e Integração, aplicadas por consultor licenciado com o PDCAction, em desenvolvimento.",
   },
   {
-    pergunta: "Como agendo uma conversa?",
+    pergunta: "Como falo com a GEIO?",
     resposta: (
       <>
-        Por e-mail. Agendamento e dúvidas são tratados exclusivamente por{" "}
+        Por e-mail, exclusivamente:{" "}
         <a href="mailto:daianegondim@unipam.edu.br">daianegondim@unipam.edu.br</a> — canal único,
         com registro formal da solicitação.
       </>
     ),
     textoSimples:
-      "Por e-mail. Agendamento e dúvidas são tratados exclusivamente por daianegondim@unipam.edu.br, canal único com registro formal.",
+      "Por e-mail, exclusivamente: daianegondim@unipam.edu.br. Canal único, com registro formal da solicitação.",
   },
 ];

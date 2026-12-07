@@ -10,7 +10,7 @@ export function Rodape() {
           <div className="rodape-bloco">
             <p className="rotulo">Contato</p>
             <a href={`mailto:${marca.email}`}>{marca.email}</a>
-            <span>Agendamento e dúvidas por e-mail.</span>
+            <span>Canal único de contato institucional.</span>
           </div>
           <div className="rodape-bloco">
             <p className="rotulo">Perfil</p>

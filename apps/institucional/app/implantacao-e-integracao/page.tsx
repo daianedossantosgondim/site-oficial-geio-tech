@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Acao, Envelope, Grade, Heroi, ListaTecnica, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
-import { marca } from "@geio/tokens";
+import { Acao, Envelope, Grade, Heroi, ListaTecnica, Nota, Pilha, Secao, SecaoCabecalho } from "@geio/ui";
+import { marca, produto } from "@geio/tokens";
 import { metadadosDaRota } from "@/conteudo/metadados";
 
 export const metadata = metadadosDaRota({
@@ -10,7 +10,7 @@ export const metadata = metadadosDaRota({
   caminho: "/implantacao-e-integracao",
 });
 
-const ASSUNTO = encodeURIComponent("Solicitação - Implantação e Integração");
+const ASSUNTO = encodeURIComponent("Lista de interesse - Implantação GEIO com PDCAction");
 
 export default function Implantacao() {
   return (
@@ -18,11 +18,11 @@ export default function Implantacao() {
       <Heroi>
         <Envelope>
           <Pilha>
-            <p className="rotulo">Etapa 3 da sequência</p>
+            <p className="rotulo">Etapa 3 da sequência · em desenvolvimento</p>
             <h1>Implantação e Integração</h1>
             <p className="subtitulo">
-              A Varredura entrega o diagnóstico e o plano. A Implantação executa esse plano na
-              operação real, pelo consultor licenciado GEIO, com o software PDCAction.
+              A Varredura entrega o diagnóstico e o plano. A Implantação executa o plano na operação
+              real. Quem executa é o consultor licenciado GEIO, com o software PDCAction.
             </p>
           </Pilha>
         </Envelope>
@@ -84,14 +84,13 @@ export default function Implantacao() {
               rotulo="Investimento"
               titulo="Sob consulta"
               tituloId="titulo-investimento"
-              subtitulo="Definido a partir do número de ações do Plano de Compatibilização entregue na Varredura. O cliente conhece esse número antes de contratar."
+              subtitulo="Definido pelo número de ações do Plano de Compatibilização entregue na Varredura. A indústria conhece o valor antes de contratar. O PDCAction está em desenvolvimento: entre na lista de interesse e seja avisado no lançamento."
             />
-            <Acao
-              href={`mailto:${marca.email}?subject=${ASSUNTO}`}
-              valor="O enquadramento vem na resposta."
-            >
-              Solicitar por e-mail
-            </Acao>
+            <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Entrar na lista de interesse</Acao>
+            <Nota className="espaco-acima-largo">
+              Disponível agora:{" "}
+              <Link href="/diagnostico-preliminar-parametrico">{produto.nome}</Link>.
+            </Nota>
           </Pilha>
         </Envelope>
       </Secao>
