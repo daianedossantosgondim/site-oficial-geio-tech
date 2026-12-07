@@ -50,7 +50,7 @@ export default function PDCAction() {
           />
           <DuasColunas>
             <div>
-              <p className="rotulo">O que a indústria passa a exigir — o que a GEIO chama de PCP 5.0</p>
+              <p className="rotulo">O que a indústria passa a exigir</p>
               <ul>
                 <li>Previsão de demanda precisa e estoque otimizado</li>
                 <li>Programação autônoma da produção</li>
