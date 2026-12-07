@@ -120,6 +120,17 @@ export default function PDCAction() {
         </Envelope>
       </Secao>
 
+      <Secao rotuladaPor="titulo-visao">
+        <Envelope className="pilha-larga">
+          <SecaoCabecalho
+            rotulo="Visão"
+            titulo="O futuro digital twin da gestão"
+            tituloId="titulo-visao"
+            subtitulo="O PDCAction caminha para ser o gêmeo digital da gestão: uma réplica viva da operação, com seus processos, decisões e indicadores, onde cada decisão pode ser testada antes de chegar à operação real."
+          />
+        </Envelope>
+      </Secao>
+
       <Secao rotuladaPor="titulo-interesse">
         <Envelope>
           <Pilha>
