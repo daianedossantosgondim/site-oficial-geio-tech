@@ -96,10 +96,14 @@ export default function Varredura() {
               rotulo="Solicitação"
               titulo="Agendamento por e-mail"
               tituloId="titulo-solicitacao"
-              subtitulo="Indústrias: informe o número de setores e o segmento da operação. Consultores interessados em aplicar o framework GEIO com o PDCAction: informe sua área de atuação."
+              subtitulo="Informe o número de setores e o segmento da sua indústria. O enquadramento e o cronograma vêm na resposta."
             />
             <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Solicitar por e-mail</Acao>
             <Nota className="espaco-acima-largo">
+              É consultor e quer aplicar o framework GEIO com o PDCAction? Escreva para{" "}
+              <a href={`mailto:${marca.email}?subject=${encodeURIComponent("Consultor - framework GEIO com PDCAction")}`}>{marca.email}</a>.
+            </Nota>
+            <Nota>
               Empresas que concluem a Varredura têm acesso à{" "}
               <Link href="/implantacao-e-integracao">Implantação e Integração</Link>, que executa o
               Plano de Compatibilização na operação real.
