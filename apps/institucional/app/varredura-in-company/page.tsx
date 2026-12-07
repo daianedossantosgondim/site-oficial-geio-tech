@@ -8,11 +8,11 @@ import { metadadosDaRota } from "@/conteudo/metadados";
 export const metadata = metadadosDaRota({
   titulo: "Varredura Paramétrica In-Company",
   descricao:
-    "Investigação in-company que cobre a operação inteira: diagnóstico com IIO e CCS reais, evidência de conformidade NR-1 e Plano de Compatibilização.",
+    "Aplicação do framework GEIO na operação inteira, por consultores licenciados com o software PDCAction: IIO e CCS reais, evidência de conformidade NR-1 e Plano de Compatibilização.",
   caminho: "/varredura-in-company",
 });
 
-const ASSUNTO = encodeURIComponent("Solicitação - Varredura Paramétrica In-Company");
+const ASSUNTO = encodeURIComponent("Varredura Paramétrica In-Company - framework GEIO com PDCAction");
 
 export default function Varredura() {
   return (
@@ -23,8 +23,8 @@ export default function Varredura() {
             <p className="rotulo">Etapa 2 da sequência</p>
             <h1>Varredura Paramétrica In-Company</h1>
             <p className="subtitulo">
-              Investigação presencial de causas-raiz, interfaces organizacionais, restrições
-              estruturais e governança. Cobre a empresa inteira — não um recorte de setor.
+              Aplicação do framework GEIO na empresa inteira — causas-raiz, interfaces
+              organizacionais, restrições estruturais e governança — aplicada por consultores licenciados, com o software PDCAction conduzindo o método.
             </p>
           </Pilha>
         </Envelope>
@@ -32,14 +32,14 @@ export default function Varredura() {
 
       <Secao rotuladaPor="titulo-fases">
         <Envelope>
-          <SecaoCabecalho rotulo="Como funciona" titulo="Cinco fases, com validação final da Arquiteta-Chefe" tituloId="titulo-fases" />
+          <SecaoCabecalho rotulo="Como funciona" titulo="Cinco fases, conduzidas pelo PDCAction" tituloId="titulo-fases" />
           <ListaTecnica
             itens={[
               { codigo: "Fase 1", descricao: <><strong>Alinhamento de escopo</strong> — mapeamento dos setores e macroprocessos cobertos, com enquadramento formal.</> },
-              { codigo: "Fase 2", descricao: <><strong>Coleta de evidências</strong> — entrevistas técnicas por setor, observação de fluxo e mapeamento das interfaces entre áreas.</> },
-              { codigo: "Fase 3", descricao: <><strong>Diagnóstico</strong> — cálculo do IIO e da CCS por setor e consolidado, com aplicação dos Críticos Invariáveis.</> },
+              { codigo: "Fase 2", descricao: <><strong>Coleta de evidências</strong> — o consultor licenciado registra no PDCAction as entrevistas técnicas por setor, a observação de fluxo e as interfaces entre áreas.</> },
+              { codigo: "Fase 3", descricao: <><strong>Diagnóstico</strong> — o PDCAction calcula o IIO e a CCS por setor e consolidado, aplicando os Críticos Invariáveis.</> },
               { codigo: "Fase 4", descricao: <><strong>Compatibilização</strong> — definição dos Vetos Estruturais e redesenho dos Campos de Ordem.</> },
-              { codigo: "Fase 5", descricao: <><strong>Revisão estrutural</strong> — validação técnica e assinatura dos entregáveis pela Arquiteta-Chefe.</> },
+              { codigo: "Fase 5", descricao: <><strong>Revisão estrutural</strong> — validação dos entregáveis no PDCAction, pelos critérios do framework GEIO, e assinatura do consultor licenciado.</> },
             ]}
           />
         </Envelope>
@@ -47,7 +47,7 @@ export default function Varredura() {
 
       <Secao rotuladaPor="titulo-entregaveis">
         <Envelope>
-          <SecaoCabecalho rotulo="Entregáveis" titulo="Três documentos assinados" tituloId="titulo-entregaveis" />
+          <SecaoCabecalho rotulo="Entregáveis" titulo="Três documentos gerados pelo PDCAction" tituloId="titulo-entregaveis" />
           <Grade>
             <div>
               <h3>Diagnóstico proprietário</h3>
@@ -82,8 +82,9 @@ export default function Varredura() {
             ]}
           />
           <Nota>
-            Clientes do <Link href="/diagnostico-preliminar-parametrico">{produto.nome}</Link> têm
-            prioridade de atendimento na fila.
+            A Varredura é aplicada por consultores licenciados GEIO, com o software PDCAction (em
+            desenvolvimento). O primeiro passo da indústria é o{" "}
+            <Link href="/diagnostico-preliminar-parametrico">{produto.nome}</Link>.
           </Nota>
         </Envelope>
       </Secao>
@@ -95,7 +96,7 @@ export default function Varredura() {
               rotulo="Solicitação"
               titulo="Agendamento por e-mail"
               tituloId="titulo-solicitacao"
-              subtitulo="Informe o número de setores e o segmento da operação. O enquadramento de escopo e o cronograma são definidos na resposta."
+              subtitulo="Indústrias: informe o número de setores e o segmento da operação. Consultores interessados em aplicar o framework GEIO com o PDCAction: informe sua área de atuação."
             />
             <Acao href={`mailto:${marca.email}?subject=${ASSUNTO}`}>Solicitar por e-mail</Acao>
             <Nota className="espaco-acima-largo">

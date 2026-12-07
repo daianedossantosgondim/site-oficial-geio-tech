@@ -720,6 +720,12 @@ td.valor { font-family: var(--fonte-dados); font-variant-numeric: tabular-nums; 
 }
 
 @media (max-width: 760px) {
-  .apresentacao { grid-template-columns: 1fr; gap: 1.75rem; }
-  .retrato { max-width: 260px; }
+  .apresentacao { grid-template-columns: 1fr; gap: 1.75rem; justify-items: center; text-align: center; }
+  /* No celular o retrato ocupa a largura útil (até 360px), centralizado,
+     com moldura fina para não roubar espaço da foto. */
+  .retrato { max-width: min(300px, 100%); padding: 6px; margin-inline: auto; }
+  /* Mais vertical no celular (3:4), cortando as laterais e preservando o rosto. */
+  .retrato img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%; }
+  /* No Sobre, a foto sobe para perto do menu. */
+  .heroi:has(.apresentacao) { padding-top: 2rem; }
 }

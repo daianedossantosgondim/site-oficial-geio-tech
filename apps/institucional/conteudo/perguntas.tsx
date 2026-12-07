@@ -31,13 +31,14 @@ export const PERGUNTAS_PRODUTO: Pergunta[] = [
     resposta: (
       <>
         Este é uma leitura autoatendida, entregue digitalmente, sem visita. A{" "}
-        <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link> é a investigação
-        presencial que cobre a operação inteira, com entrevistas por setor, observação de fluxo e
-        cálculo de IIO e CCS sobre dados reais da sua empresa.
+        <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link> é a aplicação
+        do framework GEIO na operação inteira, por consultor licenciado com o software PDCAction:
+        entrevistas por setor, observação de fluxo e cálculo de IIO e CCS sobre dados reais da sua
+        empresa.
       </>
     ),
     textoSimples:
-      "O Diagnóstico é uma leitura autoatendida, entregue digitalmente, sem visita. A Varredura é a investigação presencial que cobre a operação inteira, com cálculo de IIO e CCS sobre dados reais.",
+      "O Diagnóstico é uma leitura autoatendida, entregue digitalmente, sem visita. A Varredura é a aplicação do framework GEIO na operação inteira, por consultor licenciado com o PDCAction, com cálculo de IIO e CCS sobre dados reais.",
   },
   {
     pergunta: "Posso desistir da compra?",
@@ -76,9 +77,9 @@ export const PERGUNTAS_FRAMEWORK: Pergunta[] = [
   {
     pergunta: "O que significa GEIO, e é consultoria?",
     resposta:
-      "GEIO é a sigla de Gestão Estrutural da Incompatibilidade Organizacional. E não, não é consultoria: é um framework de arquitetura operacional — princípios, método, indicadores e governança. A Varredura Paramétrica In-Company é a aplicação prática desse framework em campo, mas o framework existe independentemente dela.",
+      "GEIO é a sigla de Gestão Estrutural da Incompatibilidade Organizacional. E não, não é consultoria: é um framework de arquitetura operacional — princípios, método, indicadores e governança. A Varredura Paramétrica In-Company é a aplicação prática desse framework, feita por consultores licenciados com o software PDCAction — o framework existe independentemente dela.",
     textoSimples:
-      "GEIO é a sigla de Gestão Estrutural da Incompatibilidade Organizacional — um framework de arquitetura operacional, não uma consultoria. A Varredura In-Company é a aplicação prática dele em campo.",
+      "GEIO é a sigla de Gestão Estrutural da Incompatibilidade Organizacional — um framework de arquitetura operacional, não uma consultoria. A Varredura In-Company é a aplicação prática dele, por consultores licenciados com o PDCAction.",
   },
   {
     pergunta: "Por que o preço da Varredura varia?",
@@ -98,15 +99,15 @@ export const PERGUNTAS_FRAMEWORK: Pergunta[] = [
     pergunta: "Há suporte após a entrega?",
     resposta: (
       <>
-        Sim. Contato institucional direto com a Arquiteta-Chefe por e-mail:{" "}
+        Sim. Dúvidas institucionais por e-mail:{" "}
         <a href="mailto:daianegondim@unipam.edu.br">daianegondim@unipam.edu.br</a>. Operações que
-        concluem a Varredura podem contratar a{" "}
+        concluem a Varredura podem seguir, com o consultor licenciado, para a{" "}
         <Link href="/implantacao-e-integracao">Implantação e Integração</Link>, que executa o Plano
         de Compatibilização e mede o resultado.
       </>
     ),
     textoSimples:
-      "Sim. Contato direto com a Arquiteta-Chefe por e-mail. Operações que concluem a Varredura podem contratar a Implantação e Integração.",
+      "Sim. Dúvidas institucionais por e-mail. Operações que concluem a Varredura podem seguir para a Implantação e Integração com o consultor licenciado.",
   },
   {
     pergunta: "Como agendo uma conversa?",

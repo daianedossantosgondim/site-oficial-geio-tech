@@ -154,7 +154,7 @@ export default function PaginaProduto() {
               { codigo: "Passo 1", descricao: <>Pagamento único de {produto.precoTexto} pela plataforma Kiwify, que intermedeia a transação. A GEIO não coleta nem armazena dados de cartão.</> },
               { codigo: "Passo 2", descricao: "Acesso aos três artefatos liberado imediatamente pela própria plataforma. Sem fila, sem agendamento, sem reunião de apresentação." },
               { codigo: "Passo 3", descricao: <>Dúvidas sobre o conteúdo entregue vão direto para a Arquiteta-Chefe, por e-mail: <a href={`mailto:${marca.email}`}>{marca.email}</a>. Canal único, com registro formal da solicitação.</> },
-              { codigo: "Passo 4", descricao: <>Sua operação passa a ter prioridade de atendimento na fila da <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link> — a etapa seguinte, se e quando fizer sentido.</> },
+              { codigo: "Passo 4", descricao: <>A etapa seguinte é a <Link href="/varredura-in-company">Varredura Paramétrica In-Company</Link>, aplicada por consultor licenciado GEIO com o PDCAction — se e quando fizer sentido.</> },
             ]}
           />
           <Nota className="espaco-acima-largo">
