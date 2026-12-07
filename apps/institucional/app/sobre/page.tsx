@@ -21,7 +21,7 @@ export default function Sobre() {
               <h1>Daiane Gondim</h1>
               <p className="subtitulo">
                 Arquiteta-Chefe da GEIO. Criou o framework GEIO — Gestão Estrutural da
-                Incompatibilidade Organizacional — e desenvolve o PDCAction, o software que o aplica.
+                Incompatibilidade Organizacional — e desenvolve o PDCAction, plataforma de inteligência operacional.
                 Conduz a tecnologia da geio.tech e responde, como custodiante formal, pela integridade
                 do método.
               </p>
