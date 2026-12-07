@@ -103,9 +103,9 @@ export default function PDCAction() {
             itens={[
               { codigo: "01", descricao: <><strong>Validação humana obrigatória</strong> — nenhuma decisão crítica é executada, nem enviada ao ERP, sem aprovação registrada de um responsável.</> },
               { codigo: "02", descricao: <><strong>Trilha de auditoria</strong> — cada mudança em dados, documentos ou decisões fica registrada: o que mudou, quem efetuou, quando e com base em quê.</> },
-              { codigo: "03", descricao: <><strong>Controle de quem pode validar</strong> — só usuários habilitados aprovam e assinam artefatos sob o framework GEIO.</> },
+              { codigo: "03", descricao: <><strong>Acesso por cargo</strong> — cada pessoa vê, decide e aprova conforme o seu cargo; só cargos habilitados validam e assinam artefatos sob o framework GEIO.</> },
               { codigo: "04", descricao: <><strong>Vetos Estruturais</strong> — regras de desenho que impedem a repetição do erro já identificado.</> },
-              { codigo: "05", descricao: <><strong>Conformidade NR-1</strong> — a Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
+              { codigo: "05", descricao: <><strong>Conformidade NR-1, cargo a cargo</strong> — o PDCAction é organizado por cargos e contempla todos os cargos da empresa, como exige a NR-1. A Carga Cognitiva Sistêmica (CCS) calculada vira registro documental da gestão de riscos psicossociais.</> },
             ]}
           />
         </Envelope>
